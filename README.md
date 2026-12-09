@@ -499,4 +499,4 @@ Qwen3.8-Flash-Next 是 125B MoE，Ollama/llama.cpp 跑不动这个规模。Strat
 
 ## 许可
 
-本仓库原创部分（配置、启动器、WebUI、文档）以 **MIT** 发布，见 [`LICENSE`](LICENSE)。
+本仓库原创部分（配置、启动器、WebUI、文档）以 **AGPL-3.0** 发布，见 [`LICENSE`](LICENSE)。

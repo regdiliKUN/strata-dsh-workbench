@@ -163,4 +163,4 @@ See [NOTICE.md](NOTICE.md).
 
 ## License
 
-Original parts of this repo are **MIT** — see [LICENSE](LICENSE).
+Original parts of this repo are **AGPL-3.0** — see [LICENSE](LICENSE).
