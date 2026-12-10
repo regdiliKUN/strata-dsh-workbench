@@ -1,3 +1,5 @@
+[简体中文](README.md) | **English** | [日本語](README.ja.md)
+
 # strata-dsh-workbench
 
 Wire the **Strata inference engine** and the **DeepSeek Harness (dsh) agent** into one

@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # strata-dsh-workbench
 
 把 **Strata 推理引擎** 和 **DeepSeek Harness (dsh) Agent** 拼成一个开箱能用的本地 AI 工作台。
